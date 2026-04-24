@@ -84,15 +84,6 @@ This project performs a comprehensive **Exploratory Data Analysis (EDA)** using 
 
 ---
 
-## 📁 File Structure
-
-```
-SQL-EDA-World-Layoffs/
-│
-├── README.md
-└── Project2_Exploratory_Data_Analysis.sql
-```
-
 > **Note:** This project uses `layoffs_staging2` — the cleaned table produced by Project 1. To reproduce this analysis, run the data cleaning script first from the Project 1 repository.
 
 ---
